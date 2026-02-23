@@ -6,6 +6,17 @@
 
 # Naming cheatsheet
 
+
+
+
+VALHALLA CALLING ME 
+
+
+
+
+
+
+
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
