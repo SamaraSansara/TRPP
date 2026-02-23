@@ -11,12 +11,12 @@
 
 VALHALLA CALLING ME 
 
+THOR IS THE BEST
 
 
 
 
-
-
+NACHER VOLCHIKA 
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
