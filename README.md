@@ -11,12 +11,18 @@
 
 VALHALLA CALLING ME 
 
+<<<<<<< HEAD
 THOR IS THE BEST
+=======
+>>>>>>> branch2
 
 
 
+ 
+=======
 
-NACHER VOLCHIKA 
+
+>>>>>>> branch2
 - [English language](#english-language)
 - [Naming convention](#naming-convention)
 - [S-I-D](#s-i-d)
